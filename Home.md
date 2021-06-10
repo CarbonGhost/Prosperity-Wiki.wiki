@@ -1,0 +1,1 @@
+Prosperity is a survival-multiplayer Minecraft server.
