@@ -1,5 +1,3 @@
-# Tweaks and changes
-
 This is a comprehensive list of changes made to the vanilla game. All of these changes were made to improve the gameplay experience.
 
 ## Crafting tweaks
