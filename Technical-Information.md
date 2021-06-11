@@ -1,1 +1,1 @@
-*Nothing here yet . . .*
+Technical information will go here, server specs, server options, seed, etc.
