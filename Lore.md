@@ -1,1 +1,1 @@
-*Nothing here yet . . .*
+Lore is written as it occurs on the server, those events will be cataloged here.
