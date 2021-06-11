@@ -22,7 +22,7 @@ These rules are related to playing on the Minecraft server, Discord rules are li
 
 4.  ### Don't use illegal modifications
 
-    Hacked clients, x-ray mods and resource packs, and exploits are prohibited, a full list of allowed mods can be found here. *<-- add mod list here*
+    Hacked clients, x-ray mods and resource packs, and exploits are prohibited, a full list of allowed mods can be found [here](https://github.com/CarbonGhost/Prosperity/wiki/Allowed-mods).
 
 5.  ### Keep standards high
 
