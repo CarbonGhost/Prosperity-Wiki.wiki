@@ -1,1 +1,1 @@
-Technical information will go here, server specs, server options, seed, etc.
+Seed: 2745802710756109699
