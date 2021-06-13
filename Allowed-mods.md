@@ -8,8 +8,10 @@ This is not a complete list, there are no loopholes. If a mod isn't on this list
 |       ✔ | Any mod that adds or rearranges HUD elements                 | This does not include X-ray, tracers, and anything that is not visible from the vanilla F3 menu. |
 |       ✔ | ReplayMod                                                    |                                                              |
 |       ✔ | Mods that add auto clicking or macros                        | This does not include mods that add smart autofishing.       |
-|       ✔ | HYLA/WAWLA/WAILA/WTHIT                                       |                                                              |
+|       ✔ | HYLA/WAWLA/WAILA/WTHIT and other tooltip mods                                        |                                                              |
 |       ✔ | Mods that add glowing textures to ores                       |                                                              |
 |       ✔ | Any minimap mod                                              | So long as it's not violating the rules of any minigames/community events. |
 |       ✔ | Any mod that adds a zoom function                            |                                                              |
+|       ✔ | AutoSwitch |                                                              |
+|       ✔ | Any mod that adds chat features | As long as it's not used to spam the server.                                                             |
 |       ✖ | Any mod that advertises, or is intended to function as a hacked client | Even if you do not use the features provided they are not allowed. |
