@@ -107,6 +107,11 @@ These mods were chosen to improve the gameplay without sacrificing the vanilla f
 
 ### Quality of life
 
+- **Sort inventories easily**
+
+  Sort chests and inventories with one click. Requires the mod to be installed on the client.
+  [[Inventory Sorting]](https://www.curseforge.com/minecraft/mc-mods/inventory-sorting)
+
 - **See mobs that are preventing you from sleeping**
 
   Clicking on a bed will highlight nearby monsters that are preventing you from sleeping.
@@ -357,6 +362,12 @@ All of these changes were made for the sake of improving server performance, wit
 
   [[Krypton]](https://github.com/astei/krypton)
 
+- **Furnaces are better optimized**
+
+  Makes the server have better TPS.
+
+  [[Fast Furnace for Fabric]](https://www.curseforge.com/minecraft/mc-mods/fast-furnace-for-fabric)
+
 - **XP orbs are combined**
   
   This reduces the number of entities and increases server performance.
@@ -420,6 +431,18 @@ Various changes to enchanting have been made. I decided to make these changes be
     You can now put multiple types of enchantments on one weapon, like sharpness and smite.
 
     [[Expanded Weapon Enchanting]](https://modrinth.com/mod/expanded-weapon-enchanting)
+
+-   **Tridents support more enchantments**
+
+    Tridents can now be enchanted with sword enchantments such as looting, sharpness, or knockback.
+
+    [[Expanded Trident Enchanting]](https://www.curseforge.com/minecraft/mc-mods/expanded-trident-enchanting)
+
+-   **Axes take proper durability loss**
+
+    Axes take the same amount of durability loss as swords when used for attacking.
+
+    [[Axes Are Weapons]](https://www.curseforge.com/minecraft/mc-mods/axes-are-weapons)
 
 ### Configs
 
