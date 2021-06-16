@@ -10,7 +10,7 @@ These rules are related to playing on the Minecraft server, Discord rules are li
 
 1.  ### Greifing is prohibited
 
-    Causing excessive damage to builds, taking items without permission, and intentionally causing excessive harm to other players is not allowed. This does not prohibit pranks and good natured trolling.
+    Causing excessive damage to builds, taking items without permission, and intentionally causing excessive harm to other players is not allowed. This does not prohibit pranks and good matured trolling.
 
 2.  ### Be considerate of server performance
 
@@ -22,7 +22,7 @@ These rules are related to playing on the Minecraft server, Discord rules are li
 
 4.  ### Don't use illegal modifications
 
-    Hacked clients, x-ray mods and resource packs, and exploits are prohibited, a full list of allowed mods can be found [here](https://github.com/CarbonGhost/Prosperity/wiki/Allowed-mods).
+    Hacked clients, x-ray mods and resource packs, and exploits are prohibited, a list of allowed mods can be found [here](https://github.com/CarbonGhost/Prosperity/wiki/Allowed-mods).
 
 5.  ### Keep standards high
 
