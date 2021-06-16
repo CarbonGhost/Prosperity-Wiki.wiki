@@ -1,11 +1,11 @@
-This is a comprehensive list of changes made to the vanilla game. All of these changes were made to improve the gameplay experience.
+This is a comprehensive list of changes made to the vanilla game. All of these changes were made to improve the gameplay experience. Some mods require you to install them on the client to be used, [see here](#Client mods).
 
 ## Crafting tweaks
 
 These are custom variations made to the vanilla recipes, they improve some recipes and make some items farmable that previously weren't.
 
 -   **Better crafting**
-    
+  
     -   Blackstone can be used in place of cobblestone.
     -   Concrete powder can be smelted to make the corresponding color of glass..
     -   Rotten flesh can be smelted to be turned into leather.
@@ -493,3 +493,17 @@ optimizedHardHitBoxEntityCollision true
 optimizedTNTHighPriority true
 updateSuppressionCrashFix true
 ```
+
+## Client mods
+
+You can play on the server with a vanilla client, OptiFine, or using different mods, but you have to install these mods if you want to use their associated features. It is recommended, if not your only choice, that you use the Fabric versions of these mods.
+
+-   **SimpleVoiceChat**
+
+    [Downloads](https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat)
+-   **Inventory Sorting**
+
+    [Downloads](https://www.curseforge.com/minecraft/mc-mods/inventory-sorting)
+-   **TPS Graph**
+
+    [Downloads](https://www.curseforge.com/minecraft/mc-mods/servertick)
