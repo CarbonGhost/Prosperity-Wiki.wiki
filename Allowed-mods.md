@@ -10,7 +10,7 @@ This is not a complete list, there are no loopholes. If a mod isn't on this list
 |       ✔ | ReplayMod                                                    |                                                              |
 |       ✔ | Mods that add auto clicking or macros                        | This does not include mods that add smart autofishing.       |
 |       ✔ | HYLA/WAWLA/WAILA/WTHIT and other tooltip mods                                        |                                                              |
-|       ✔ | Mods that add glowing textures to ores                       |                                                              |
+|       ✔ | Mods that add glowing textures to ores                       | This means emmisive lights, not X-ray.                                                        |
 |       ✔ | Any minimap mod                                              | So long as it's not violating the rules of any minigames/community events. |
 |       ✔ | Any mod that adds a zoom function                            |                                                              |
 |       ✔ | AutoSwitch |                                                              |
