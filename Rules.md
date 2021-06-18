@@ -28,6 +28,10 @@ These rules are related to playing on the Minecraft server, Discord rules are li
 
     Meme builds, NSFW map art, and low effort projects don't belong on this server. You're not going to be banned for having an ugly house, but please try your best to finish projects and keep a high standard of building.
 
+6.  ### Don't ask for special treatment
+
+    Don't ask admins to give you items, teleport you, etc. In most cases these commands are disabled for OP players anyways.
+
 ## Wiki rules
 
 These rules pertain to the wiki on GitHub, you know, the one you're reading right now.
