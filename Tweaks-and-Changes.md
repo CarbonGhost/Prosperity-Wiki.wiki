@@ -368,6 +368,19 @@ All of these changes were made for the sake of improving server performance, wit
 
   [[Fast Furnace for Fabric]](https://www.curseforge.com/minecraft/mc-mods/fast-furnace-for-fabric)
 
+- **Memory usage is reduced**
+
+  The memory usage of the server is reduced, making the server faster.
+
+  [[Hydrogen]](https://modrinth.com/mod/hydrogen)
+
+
+- **Memory usage is reduced, again**
+
+  The memory usage of the server is reduced, making the server faster.
+
+  [[FerriteCore]](https://modrinth.com/mod/ferrite-core)
+
 - **XP orbs are combined**
   
   This reduces the number of entities and increases server performance.
