@@ -132,12 +132,30 @@ These mods were chosen to improve the gameplay without sacrificing the vanilla f
 
   [[Monsters in the Closet]](https://www.curseforge.com/minecraft/mc-mods/monsters-in-the-closet)
 
+- **Don't trample your crops**
+
+  Crops can't be trampled if you're wearing feather falling boots.
+
+  [[MiniTweaks - noFeatherFallingTrample]](https://github.com/manyrandomthings/minitweaks/tree/1.1.0#nofeatherfallingtrample)
+
 - **Anti-cheat is disabled**
-  
+
   The vanilla anti-cheat system is disabled to improve the experience of players with slower connections and reduce rubberbanding in some scenarios.
-  
+
   [[Carpet - antiCheatDisabled]](https://github.com/gnembon/fabric-carpet/wiki/Current-Available-Settings#anticheatdisabled)
-  
+
+- **Harvest crops with one click**
+
+  You can harvest and replant a crop when right clicking with a hoe.
+
+  [[MiniTweaks - quickHarvesting]](https://github.com/manyrandomthings/minitweaks/tree/1.1.0#quickharvesting)
+
+- **Mobs drop their nametag when killed**
+
+  Named mobs will drop a nametag when they're killed.
+
+  [[MiniTweaks - mobsDropNametag]](https://github.com/manyrandomthings/minitweaks/tree/1.1.0#mobsdropnametag)
+
 - **Ctrl + Q now works from the crafting table**
   
   Drop full stacks from crafting table slots.
@@ -191,6 +209,12 @@ These mods were chosen to improve the gameplay without sacrificing the vanilla f
   Horizontally moving ender pearls will load chunks allowing for long distance ender pearl cannons.
   
   [[Carpet Extra - enderPearlChunkLoading]](https://github.com/gnembon/carpet-extra#enderpearlchunkloading)
+  
+- **Vexes aren't (as) annoying**
+
+  Vex slowly die after the evoker is killed.
+
+  [[MiniTweaks - vexesNerf]](https://github.com/manyrandomthings/minitweaks/tree/1.1.0#vexesnerf)
 
 ### Farms
 
@@ -354,9 +378,15 @@ Many changes have been made to redstone features, including movable tile entitie
   
   [[Carpet Extra - dispensersPlayRecords]](https://github.com/gnembon/carpet-extra#dispensersplayrecords)
 
-#### Optimization
+### Optimization
 
 All of these changes were made for the sake of improving server performance, without impacting world generation or other vanilla mechanics that they shouldn't be.
+
+- **Multiple dimensions are faster**
+
+  Dimensions get their own CPU thread, this makes the game better optimized.
+
+  [[DimensionalThreading]](https://github.com/WearBlackAllDay/DimensionalThreading)
 
 - **View distance changes based on dimension**
 
@@ -471,9 +501,21 @@ Various changes to enchanting have been made. I decided to make these changes be
 
     [[Axes Are Weapons]](https://www.curseforge.com/minecraft/mc-mods/axes-are-weapons)
 
+-   **Enchant bows with mending and infinity**
+
+    You can now enchant bows with mending as well as infinity because balance isn't a thing that should exist in Minecraft.
+
+    [[MiniTweaks - infinityMendingStacking]](https://github.com/manyrandomthings/minitweaks/tree/1.1.0#infinitymendingstacking)
+    
+-   **Old armor stacking**
+
+    Brings back armor enchantment stacking from 1.14.
+
+    [[MiniTweaks - protectionStacking]](https://github.com/manyrandomthings/minitweaks/tree/1.1.0#protectionstacking)
+
 ### Configs
 
-If you want to test farm designs in a singleplayer world or on a different server you can use this configuration for Carpet, Carpet-Extra, and Carpet TIS Addition. You can paste this into your world's `carpet.conf` file, or the `carpet.conf` file found in the `config/carpet` folder on a server. If more configurations files are relevant let me know!
+If you want to test farm designs in a singleplayer world or on a different server you can use this configuration for Carpet, Carpet-Extra, Carpet TIS Addition, and MiniTweaks. You can paste this into your world's `carpet.conf` file, or the `carpet.conf` file found in the `config/carpet` folder on a server. If more configurations files are relevant let me know!
 
 ```conf
 antiCheatDisabled true
@@ -519,5 +561,10 @@ optimizedFastEntityMovement true
 optimizedHardHitBoxEntityCollision true
 optimizedTNTHighPriority true
 updateSuppressionCrashFix true
+infinityMendingStacking true
+mobsDropNametag true
+noFeatherFallingTrample true
+protectionStacking true
+quickHarvesting true
+vexesNerf true
 ```
-
