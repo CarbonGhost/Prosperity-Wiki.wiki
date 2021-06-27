@@ -24,11 +24,7 @@ These rules are related to playing on the Minecraft server, Discord rules are li
 
     Hacked clients, x-ray mods and resource packs, and exploits are prohibited, a list of allowed mods can be found [here](https://github.com/CarbonGhost/Prosperity/wiki/Allowed-mods).
 
-5.  ### Keep standards high
-
-    Meme builds, NSFW map art, and low effort projects don't belong on this server. You're not going to be banned for having an ugly house, but please try your best to finish projects and keep a high standard of building.
-
-6.  ### Don't ask for special treatment
+5.  ### Don't ask for special treatment
 
     Don't ask admins to give you items, teleport you, etc. In most cases these commands are disabled for OP players anyways.
 
@@ -43,3 +39,15 @@ These rules pertain to the wiki on GitHub, you know, the one you're reading righ
 2.  ### Don't add low quality submissions
 
     Submissions with excessive typos, wrong or poorly explained information, or redundant submissions are not allowed.
+
+## Soft rules
+
+These rules exist but aren't likely to be frequently enforced or aren't particularly strict.
+
+1.  ### Keep standards high
+
+    Meme builds, NSFW map art, and low effort projects don't belong on this server. You're not going to be banned for having an ugly house, but please try your best to finish projects and keep a high standard of building.
+
+2.  ### Stay on the Discord
+
+    If you leave the Discord server moderation gets significantly more difficult on my end, you are likely to be removed from the whitelist if you leave, but are welcome to play again when you re-join the Discord server.
