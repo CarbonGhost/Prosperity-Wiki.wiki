@@ -10,6 +10,9 @@ You can play on the server with a vanilla client, OptiFine, or using different m
 -   **Inventory Sorting**
 
     [Downloads](https://www.curseforge.com/minecraft/mc-mods/inventory-sorting)
+-   **Xaero's World Map**
+
+    [Downloads](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map)
 -   **TPS Graph**
 
     [Downloads](https://www.curseforge.com/minecraft/mc-mods/servertick)
@@ -299,6 +302,11 @@ This is probably the most game-changing set of changes, all of these changes wer
 ### Commands & Info
 
 All of these features are to give you more information. None of these commands broadcast to all players, so don't hesitate to run them.
+
+- **View the entire server map**
+
+  See the entire server map when a client mod is installed.
+  [[Xaero's World Map]](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map)
 
 - **See entity health clearly**
 
