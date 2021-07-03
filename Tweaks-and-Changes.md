@@ -36,6 +36,10 @@ These are custom variations made to the vanilla recipes, they improve some recip
     -   You get more bricks per craft.
     -   You can craft coral blocks using coral in a 3x3 grid.
     -   You can craft bundles using rabbit hides and string.
+    -   You can craft bundles using leather and string.
+    -   You can craft horse armor.
+    -   You can craft name tags.
+    -   You can craft gravel with flint.
     -   Get an appropriate number of packed ice back when crafting blue ice, packed ice from ice, etc.
     -   Get an appropriate number of string from wool.
     -   Get an appropriate number of nether wart from nether wart blocks.
@@ -169,7 +173,7 @@ These mods were chosen to improve the gameplay without sacrificing the vanilla f
   
   When you use a cactus on a block it will rotate that block without causing an update.
   
-  [[Carpet - flippinCactus]]()
+  [[Carpet - flippinCactus]](https://github.com/gnembon/fabric-carpet/wiki/Current-Available-Settings#flippincactus)
   
 - **Lead consistency**
   
@@ -201,11 +205,11 @@ These mods were chosen to improve the gameplay without sacrificing the vanilla f
   
   [[Carpet - xpNoCooldown]](https://github.com/gnembon/fabric-carpet/wiki/Current-Available-Settings#xpnocooldown)
   
-- **Empty shulker boxes stack**
+- **Empty shulkers can stack**
   
-  Empty shulker boxes can stack to 64.
+  Empty shulker boxes can stack to 64 when dropped on the ground.
   
-  [[Carpet Extra - emptyShulkerBoxStackAlways]](https://github.com/gnembon/carpet-extra#emptyshulkerboxstackalways)
+  [[Carpet Extra - stackableShulkerBoxes]](https://github.com/gnembon/fabric-carpet/wiki/Current-Available-Settings#stackableshulkerboxes)
   
 - **Ender pearls load chunks**
   
@@ -372,9 +376,9 @@ Many changes have been made to redstone features, including movable tile entitie
   [[Carpet - rotatorBlock]](https://github.com/gnembon/fabric-carpet/wiki/Current-Available-Settings#rotatorblock)
 - **New auto-crafting mechanics**
   
-  A dropper pointing into a crafting table will drop a crafting item the recipe it contains.
+  A hopper will load a crafting table, and powering it will drop the crafted item.
   
-  [[Carpet Extra - autoCraftingDropper]](https://github.com/gnembon/carpet-extra#autocraftingdropper)
+  [[Carpet autoCraftingTable]](https://github.com/gnembon/carpet-autoCraftingTable)
 - **Dispensers create jack o' lanterns**
   
   Dispensers containing shears will carve pumpkins which they are facing.
