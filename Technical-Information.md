@@ -1,8 +1,10 @@
-Server version: 1.17 (Fabric)
 
-Java version: Java 16 HotSpot
 
 # Current
+
+Server version: 1.17.1 (Fabric)
+
+Java version: Java 16 HotSpot
 
 View Distance:
 - 21 in the Overworld
@@ -21,6 +23,10 @@ Server Specs:
 
 
 # Old Server
+
+Server version: 1.17 (Fabric)
+
+Java version: Java 16 HotSpot
 
 View distance: 12 chunks in the Overworld, 8 in the Nether and End
 
