@@ -4,6 +4,10 @@ This is not a complete list, there are no loopholes. If a mod isn't on this list
 | ------: | :----------------------------------------------------------- | :----------------------------------------------------------- |
 |       ✔ | Any client sided versions of the mods listed in the "Tweaks and Changes" section | |
 |       ✔ | Any mod that makes purely aesthetic changes                  | This does not include allowing resource packs or shaders that add features similar to X-ray |
+|       ✔ | Tweakeroo | |
+|       ✔ | MiniHUD | |
+|       ✔ | Litematica | |
+|       ✔ | Camera Utilities | |
 |       ✔ | Any library mod                                              |                                                              |
 |       ✔ | Any mod that adds free-cam or changes the 3rd person perspective | As long as this does not allow you to interact with blocks, entities, containers, etc. from a distance. |
 |       ✔ | Any mod that adds or rearranges HUD elements                 | This does not include X-ray, tracers, and anything that is not visible from the vanilla F3 menu. |
