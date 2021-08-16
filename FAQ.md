@@ -10,7 +10,7 @@ The world was created on June 11th, 2021, on 1.17.
 
 ### Where is the server located?
 
-As of right now the server is hosted in Singapore, but is subject to change in the very near future.
+As of right now the server is hosted on the US West Coast.
 
 ### How do I use proximity chat?
 
