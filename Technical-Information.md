@@ -7,11 +7,11 @@ Server version: 1.17.1 (Fabric)
 Java version: Java 16 HotSpot
 
 View Distance:
-- 21 in the Overworld
+- 16 in the Overworld
 - 10 in the Nether
 - 12 in the End
 
-Spawn Chunks: 11 chunks
+Spawn Chunks: Disabled
 
 Seed: -6265140814097726510 (Default world generation)
 
