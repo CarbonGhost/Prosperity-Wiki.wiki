@@ -8,6 +8,8 @@
 
 **Player info**
 
+[Points of Interest](https://github.com/CarbonGhost/Prosperity/wiki/Points-of-Interest)
+
 [Lore](https://github.com/CarbonGhost/Prosperity/wiki/Lore)
 
 **About the server**
