@@ -22,3 +22,4 @@ This is not a complete list, there are no loopholes. If a mod isn't on this list
 |       ✔ | Fullbright, dynamic lights, etc |                                                              |
 |       ✔ | VPNs and proxies | As long as they are not used to evade bans.                                                         |
 |       ✖ | Any mod that advertises, or is intended to function as a hacked client | Even if you do not use the features provided they are not allowed. |
+|       ✖ | SeedMapper |  |
