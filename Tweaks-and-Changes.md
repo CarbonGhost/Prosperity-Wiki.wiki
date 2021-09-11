@@ -74,7 +74,7 @@ These are custom variations made to the vanilla recipes, they improve some recip
 
     More mobs have a chance to drop their head when killed.
 
-    [[VanillaTweaks - Armor Statues]](https://vanillatweaks.net/share#XxZ9nY)
+    [[VanillaTweaks - More Mob Heads]](https://vanillatweaks.net/share#XxZ9nY)
 
 -   **Nether portals are more customizable**
 
