@@ -48,6 +48,12 @@ These are custom variations made to the vanilla recipes, they improve some recip
     
     [[VanillaTweaks]](https://vanillatweaks.net/share#jSNKDa)
 
+- **Convert items back to ores**
+
+    You can now convert ore drops back to their original ore form, please note that you cannot dupe with this.
+
+    [[Back To Ores]](https://www.planetminecraft.com/data-pack/back-to-ores-5337263/#)
+
 ## Datapacks
 
 ### Building
