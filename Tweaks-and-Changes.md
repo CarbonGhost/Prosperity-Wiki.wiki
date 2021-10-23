@@ -538,39 +538,41 @@ Various changes to enchanting have been made. I decided to make these changes be
 If you want to test farm designs in a singleplayer world or on a different server you can use this configuration for Carpet, Carpet-Extra, Carpet TIS Addition, and MiniTweaks. You can paste this into your world's `carpet.conf` file, or the `carpet.conf` file found in the `config/carpet` folder on a server. If more configurations files are relevant let me know!
 
 ```conf
-protectionStacking true
-infinityMendingStacking true
-vexesNerf true
-mobsDropNametag true
-quickHarvesting true
-noFeatherFallingTrample true
 silverFishDropGravel true
 carpets true
 tooledTNT true
 combineXPOrbs true
+protectionStacking true
 commandTrackAI true
 renewableWitherSkeletons true
 optimizedTNTHighPriority true
 railDupingFix true
 commandDistance true
 renewableBlackstone true
+commandPlayer true
 missingTools true
-commandSpawn true
+commandSpawn false
 movableBlockEntities true
 renewableCoral true
 stackableShulkerBoxes true
 spawnChunksSize 0
 fakePlayerNameSuffix _bot
+infinityMendingStacking true
+slimeLooting false
 clericsFarmWarts true
 sandDupingFix true
 opPlayerNoCheat true
+commandScript ops
 commandPing true
 defaultLoggers "tps"
 straySpawningInIgloos true
 placementRotationFix true
 optimizedTNT true
+quickHarvesting true
+vexesNerf true
 commandLog true
 commandPerimeterInfo true
+mobsDropNametag true
 dispensersPlayRecords true
 xpNoCooldown true
 ctrlQCraftingFix true
@@ -583,6 +585,7 @@ antiCheatDisabled true
 optimizedHardHitBoxEntityCollision true
 lightningKillsDropsFix true
 accurateBlockPlacement true
+noFeatherFallingTrample true
 huskSpawningInTemples true
 dispensersCarvePumpkins true
 renewableDeepslate true
@@ -590,7 +593,10 @@ enderPearlChunkLoading true
 blazeMeal true
 autoCraftingTable true
 renewableSand true
+scriptsAutoload true
 flippinCactus true
 lagFreeSpawning true
 creeperSpawningInJungleTemples true
+commandMods true
+
 ```
