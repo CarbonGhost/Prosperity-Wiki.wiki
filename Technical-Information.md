@@ -17,7 +17,7 @@ Seed: -6265140814097726510 (Default world generation)
 
 Server Specs:
 - Ryzen 7 5700X
-- 12GB of RAM @ 2666MHz 
+- 12GB of RAM (8GB allocated to main server, 4GB to CMP)
 - Whatever SSD
 - Hosted in LA
 
